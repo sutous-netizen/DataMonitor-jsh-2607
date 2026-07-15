@@ -1,0 +1,7 @@
+[
+  { "id": "S-001", "name": "실리콘 웨이퍼-8인치", "avgProductionTimeMin": 0.5, "yieldRate": 0.92, "stock": 480 },
+  { "id": "S-002", "name": "GaN 에피텍셜-4인치", "avgProductionTimeMin": 0.3, "yieldRate": 0.78, "stock": 220 },
+  { "id": "S-003", "name": "SiC 파워기판-6인치", "avgProductionTimeMin": 0.8, "yieldRate": 0.92, "stock": 30 },
+  { "id": "S-004", "name": "포토레지스트-PR7", "avgProductionTimeMin": 0.2, "yieldRate": 0.95, "stock": 910 },
+  { "id": "S-005", "name": "산화막 웨이퍼-SiO2", "avgProductionTimeMin": 0.6, "yieldRate": 0.88, "stock": 0 }
+]

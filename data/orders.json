@@ -1,0 +1,10 @@
+[
+  { "orderId": "ORD-20260416-0041", "sampleId": "S-005", "customerName": "LG이노텍", "quantity": 300, "status": "RESERVED" },
+  { "orderId": "ORD-20260416-0042", "sampleId": "S-001", "customerName": "SK하이닉스", "quantity": 150, "status": "CONFIRMED" },
+  { "orderId": "ORD-20260416-0043", "sampleId": "S-003", "customerName": "삼성전자 파운드리", "quantity": 200, "status": "PRODUCING" },
+  { "orderId": "ORD-20260416-0035", "sampleId": "S-004", "customerName": "DB하이텍", "quantity": 400, "status": "CONFIRMED" },
+  { "orderId": "ORD-20260416-0040", "sampleId": "S-005", "customerName": "네패스", "quantity": 150, "status": "PRODUCING" },
+  { "orderId": "ORD-20260416-0044", "sampleId": "S-002", "customerName": "IDT", "quantity": 300, "status": "PRODUCING" },
+  { "orderId": "ORD-20260416-0020", "sampleId": "S-002", "customerName": "퀄컴", "quantity": 90, "status": "RELEASE" },
+  { "orderId": "ORD-20260416-0010", "sampleId": "S-001", "customerName": "삼성전자", "quantity": 50, "status": "REJECTED" }
+]

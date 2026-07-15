@@ -13,5 +13,44 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="소스 파일\Json">
+      <UniqueIdentifier>{a1b2c3d4-0001-4001-8001-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Model">
+      <UniqueIdentifier>{a1b2c3d4-0001-4001-8001-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Data">
+      <UniqueIdentifier>{a1b2c3d4-0001-4001-8001-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\Controller">
+      <UniqueIdentifier>{a1b2c3d4-0001-4001-8001-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\View">
+      <UniqueIdentifier>{a1b2c3d4-0001-4001-8001-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="데이터">
+      <UniqueIdentifier>{a1b2c3d4-0001-4001-8001-000000000006}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" Filter="소스 파일" />
+    <ClCompile Include="src\Json\JsonValue.cpp" Filter="소스 파일\Json" />
+    <ClCompile Include="src\Model\OrderStatus.cpp" Filter="소스 파일\Model" />
+    <ClCompile Include="src\Data\JsonDataSource.cpp" Filter="소스 파일\Data" />
+    <ClCompile Include="src\Controller\MonitoringController.cpp" Filter="소스 파일\Controller" />
+    <ClCompile Include="src\View\ConsoleDashboardView.cpp" Filter="소스 파일\View" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Json\JsonValue.h" Filter="소스 파일\Json" />
+    <ClInclude Include="src\Model\Sample.h" Filter="소스 파일\Model" />
+    <ClInclude Include="src\Model\Order.h" Filter="소스 파일\Model" />
+    <ClInclude Include="src\Model\OrderStatus.h" Filter="소스 파일\Model" />
+    <ClInclude Include="src\Data\JsonDataSource.h" Filter="소스 파일\Data" />
+    <ClInclude Include="src\Controller\MonitoringController.h" Filter="소스 파일\Controller" />
+    <ClInclude Include="src\View\ConsoleDashboardView.h" Filter="소스 파일\View" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="data\samples.json" Filter="데이터" />
+    <None Include="data\orders.json" Filter="데이터" />
   </ItemGroup>
 </Project>
