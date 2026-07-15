@@ -9,6 +9,10 @@
 #include "Data/JsonDataSource.h"
 #include "View/ConsoleDashboardView.h"
 
+#ifdef _DEBUG
+#include <gmock/gmock.h>
+#endif
+
 namespace
 {
     // 콘솔에서 한글(UTF-8)을 정상적으로 출력하고 ANSI 색상 코드를 사용할 수 있도록 설정
@@ -46,6 +50,16 @@ namespace
 
 int main(int argc, char* argv[])
 {
+#ifdef _DEBUG
+    // Debug 빌드에서만 활성화되는 gmock/gtest 실행 경로. Release 빌드에는 테스트 코드/게임목 라이브러리가
+    // 아예 컴파일되지 않으므로 이 진입점 자체가 존재하지 않는다 (DataMonitor.vcxproj 참고).
+    if (argc > 1 && std::string(argv[1]) == "--test")
+    {
+        ::testing::InitGoogleMock(&argc, argv);
+        return RUN_ALL_TESTS();
+    }
+#endif
+
     EnableAnsiAndUtf8();
 
     CliOptions options = ParseArgs(argc, argv);

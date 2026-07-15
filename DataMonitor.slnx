@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="DataMonitor.vcxproj" />
+  <Project Path="DataMonitor.vcxproj" Id="f1b5c654-fdb8-4fc0-a770-daf395f701c5" />
 </Solution>
