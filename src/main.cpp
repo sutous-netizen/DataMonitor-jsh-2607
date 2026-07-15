@@ -51,15 +51,12 @@ namespace
 int main(int argc, char* argv[])
 {
 #ifdef _DEBUG
-    // Debug 빌드에서만 활성화되는 gmock/gtest 실행 경로. Release 빌드에는 테스트 코드/게임목 라이브러리가
-    // 아예 컴파일되지 않으므로 이 진입점 자체가 존재하지 않는다 (DataMonitor.vcxproj 참고).
-    if (argc > 1 && std::string(argv[1]) == "--test")
-    {
-        ::testing::InitGoogleMock(&argc, argv);
-        return RUN_ALL_TESTS();
-    }
-#endif
-
+    // Debug 빌드는 gmock/gtest TC 실행 전용 진입점으로 동작한다. 별도 옵션 없이 실행 파일을
+    // 그대로 실행하면 전체 TC가 수행된다. Release 빌드에는 테스트 코드/gmock 라이브러리가
+    // 아예 컴파일되지 않으므로(DataMonitor.vcxproj 참고) 이 분기 자체가 존재하지 않는다.
+    ::testing::InitGoogleMock(&argc, argv);
+    return RUN_ALL_TESTS();
+#else
     EnableAnsiAndUtf8();
 
     CliOptions options = ParseArgs(argc, argv);
@@ -97,4 +94,5 @@ int main(int argc, char* argv[])
 
     std::cout << "\n모니터링 도구를 종료합니다.\n";
     return 0;
+#endif
 }
